@@ -1,5 +1,6 @@
-  {
-        "version": "1.1.0",
-  "download_url": "https://github.com/mizo-blind/mizo-blind-pdf-reader/releases/latest/download/MizoBlindPDFReader_Setup.exe",
-      "notes": "Mizo Blind PDF Reader v1.1.0 - Reader window hran, Mizo/English page number (Phek/Page), leh Home screen Exit button (Alt+X) belh a ni."
+{
+  "version": "1.2.0",
+  "download_url": "https://github.com/Mizo-Blind/mizo-blind-pdf-reader/releases/latest/download/MizoBlindPDFReader_Setup.exe",
+  "notes": "## What's New in v1.2.0\n\n- **New \"Send Feedback\" Button:** Added a \"Send Feedback\" button (\"Feedback Thawnna\" in Mizo) on the Home screen so users can easily share suggestions or report issues through an accessible online form.\n- **Improved Auto-Update & Installer Reliability:** Upgraded the updater and installer to perform clean, silent in-place upgrades over existing installations without creating duplicate folders or requiring manual license re-acceptance.\n- **Improved Screen Reader Navigation:** Removed legacy keyboard shortcut characters from button labels for cleaner, conflict-free Tab navigation with screen readers.\n- **Updated Documentation & Privacy Notice:** Updated the README, License Agreement, and Privacy Policy to clearly explain how optional feedback and update checks use the internet while keeping all PDF scanning offline."
+  
 }
